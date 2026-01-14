@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AstarTrail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <div class="tag">A* GRID ROUTER</div>
+        <h1>AstarTrail</h1>
+        <p>Find a shortest path on a grid with obstacles marked as X.</p>
+      </header>
+      <section class="panel">
+        <textarea id="gridInput" rows="6">0,0,0,0
+0,X,X,0
+0,0,0,0
+0,0,X,0</textarea>
+        <div class="row">
+          <label>Start <input id="startInput" value="0,0" /></label>
+          <label>End <input id="endInput" value="3,3" /></label>
+        </div>
+        <button id="solveButton">Find path</button>
+      </section>
+      <section class="panel">
+        <h2>Result</h2>
+        <pre id="output"></pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
