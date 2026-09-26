@@ -157,6 +157,6 @@ func main() {
     if val := os.Getenv("PORT"); val != "" {
         port = val
     }
-    log.Printf("AstarTrail running at http://localhost:%s", port)
+    log.Printf("Grid Pathfinder running at http://localhost:%s", port)
     log.Fatal(http.ListenAndServe(":"+port, mux))
 }
